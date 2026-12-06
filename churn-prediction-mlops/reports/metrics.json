@@ -1,0 +1,50 @@
+{
+  "model_name": "logistic_regression",
+  "version": "20261206074840",
+  "git_sha": "unknown",
+  "threshold": 0.31999999999999995,
+  "features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "SeniorCitizen",
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "cv_comparison": {
+    "logistic_regression": {
+      "cv_roc_auc_mean": 0.8472,
+      "cv_roc_auc_std": 0.011
+    },
+    "random_forest": {
+      "cv_roc_auc_mean": 0.8447,
+      "cv_roc_auc_std": 0.0081
+    },
+    "hist_gradient_boosting": {
+      "cv_roc_auc_mean": 0.839,
+      "cv_roc_auc_std": 0.0078
+    }
+  },
+  "test_metrics": {
+    "roc_auc": 0.8458,
+    "pr_auc": 0.6543,
+    "precision": 0.4369,
+    "recall": 0.9064,
+    "f1": 0.5896,
+    "f1_at_0.5": 0.6202
+  },
+  "train_rows": 5634
+}
