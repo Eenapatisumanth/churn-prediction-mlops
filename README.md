@@ -48,7 +48,7 @@ Held-out test set (1,409 customers), selected model:
 
 ```bash
 git clone https://github.com/Eenapatisumanth/churn-prediction-mlops.git
-cd churn-prediction-mlops/churn-prediction-mlops
+cd churn-prediction-mlops
 
 make install
 make train          # downloads data, trains, writes models/ and reports/metrics.json
